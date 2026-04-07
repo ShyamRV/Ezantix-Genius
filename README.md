@@ -132,7 +132,7 @@ python agent.py
 ## 📌 Roadmap
 
 * [ ] Full PPT understanding (diagrams + context)
-* [ ] Web UI (ChatGPT-like interface)
+* [ ] Web UI (Clean Chat interface)
 * [ ] User memory (subject tracking)
 * [ ] Ranker mode (topper-style answers)
 * [ ] Voice input support
